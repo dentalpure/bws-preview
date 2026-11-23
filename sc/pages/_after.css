@@ -1,5 +1,4 @@
 /* 残り20項目の修正後で追加した要素のスタイルのみ（2026-10-24）。組み込み時はテーマ style.css の末尾に追記 */
-.req{color:#c0392b;font-size:1.2rem;margin-left:.6rem;font-weight:700}
 .opt{display:inline-block;margin-left:.8rem;padding:.1rem .8rem;border:1px solid #9aa7b8;border-radius:1rem;font-size:1.1rem;font-weight:500;color:#5a6478;vertical-align:middle}
 
 /* 会社紹介 K4 */
