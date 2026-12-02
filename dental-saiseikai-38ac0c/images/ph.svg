@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" preserveAspectRatio="none">
+  <!-- 写真の仮置き（淡い面）。本番では <img src> を写真に差し替える -->
+  <defs>
+    <pattern id="p" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="16" height="16" fill="#e6edf2"/>
+      <rect width="8" height="16" fill="#e1e9ef"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="300" fill="url(#p)"/>
+</svg>

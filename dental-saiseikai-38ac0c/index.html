@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>サンプル歯科クリニック｜トップ（土台テンプレ）</title>
+<meta name="description" content="歯科医院ホームページの土台テンプレート（架空の医院）。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gantari:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="demo-note">社内検討用｜土台の形の再現（公開・先方提示はしない）</div>
+
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-up" viewBox="0 0 20 20"><path d="M10 17V4M5 9l5-5 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 20 20"><path d="M11 3h6v6M17 3l-8 8M14 12v4.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5H8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M6.6 2.8 9 2.3l1.9 4.6-2.2 1.6a12 12 0 0 0 6.8 6.8l1.6-2.2 4.6 1.9-.5 2.4c-.3 1.3-1.5 2.3-2.9 2.2C10.1 19.1 4.9 13.9 4.4 5.7c-.1-1.4.9-2.6 2.2-2.9Z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8.5" cy="14.5" r="1.3" fill="currentColor"/><circle cx="12" cy="14.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="14.5" r="1.3" fill="currentColor"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" fill="currentColor"/></symbol>
+  <symbol id="i-room" viewBox="0 0 24 24"><path d="M4 19V9l8-5 8 5v10Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 19v-5h4v5M12 7.5v3M10.5 9h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-yen" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m8.5 7 3.5 5 3.5-5M12 12v5.5M9 12.5h6M9 15h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mark" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#038dd8"/><circle cx="24" cy="24" r="17.5" fill="none" stroke="#fff" stroke-width="1.4" opacity=".55"/><path d="M17.2 14.5c2.6-1 4.6.4 6.8.4s4.2-1.4 6.8-.4c2.7 1.1 3.4 4.3 2.6 7.4-.8 3-1.6 4.5-2.1 7.8-.4 2.6-1 4.8-2.4 4.8-1.6 0-1.8-2.4-2.4-4.9-.4-1.7-1.2-2.6-2.5-2.6s-2.1.9-2.5 2.6c-.6 2.5-.8 4.9-2.4 4.9-1.4 0-2-2.2-2.4-4.8-.5-3.3-1.3-4.8-2.1-7.8-.8-3.1-.1-6.3 2.6-7.4Z" fill="#fff"/></symbol>
+  <symbol id="i-c1" viewBox="0 0 64 64"><path d="M22 14c4-1.6 7 .6 10 .6s6-2.2 10-.6c4 1.7 5 6.5 3.8 11.2-1.2 4.5-2.4 6.8-3.2 11.8-.6 3.9-1.5 7.2-3.6 7.2-2.4 0-2.7-3.6-3.6-7.4-.6-2.6-1.8-3.9-3.4-3.9s-2.8 1.3-3.4 3.9c-.9 3.8-1.2 7.4-3.6 7.4-2.1 0-3-3.3-3.6-7.2-.8-5-2-7.3-3.2-11.8C17 20.5 18 15.7 22 14Z" fill="#fff" stroke="#0278c7" stroke-width="2.4" stroke-linejoin="round"/><path d="M44 46l4 4 8-9" fill="none" stroke="#3eadc4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-c2" viewBox="0 0 64 64"><path d="M20 14c4-1.6 7 .6 10 .6s6-2.2 10-.6c4 1.7 5 6.5 3.8 11.2-1.2 4.5-2.4 6.8-3.2 11.8-.6 3.9-1.5 7.2-3.6 7.2-2.4 0-2.7-3.6-3.6-7.4-.6-2.6-1.8-3.9-3.4-3.9s-2.8 1.3-3.4 3.9c-.9 3.8-1.2 7.4-3.6 7.4-2.1 0-3-3.3-3.6-7.2-.8-5-2-7.3-3.2-11.8C15 20.5 16 15.7 20 14Z" fill="#fff" stroke="#0278c7" stroke-width="2.4" stroke-linejoin="round"/><circle cx="34" cy="22" r="3.2" fill="#de4e31"/><path d="M46 30l8-8M50 34l6-6" stroke="#3eadc4" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="i-c3" viewBox="0 0 64 64"><circle cx="32" cy="30" r="15" fill="#fff" stroke="#0278c7" stroke-width="2.4"/><circle cx="26.5" cy="27" r="1.8" fill="#0278c7"/><circle cx="37.5" cy="27" r="1.8" fill="#0278c7"/><path d="M26 34c3.5 3.5 8.5 3.5 12 0" fill="none" stroke="#de4e31" stroke-width="2.4" stroke-linecap="round"/><path d="M27 15.5c1-3.5 4-4.5 6-3" fill="none" stroke="#0278c7" stroke-width="2.4" stroke-linecap="round"/><path d="M22 50h20" stroke="#3eadc4" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="i-c4" viewBox="0 0 64 64"><rect x="10" y="20" width="12" height="22" rx="5" fill="#fff" stroke="#0278c7" stroke-width="2.4"/><rect x="26" y="20" width="12" height="22" rx="5" fill="#fff" stroke="#0278c7" stroke-width="2.4"/><rect x="42" y="20" width="12" height="22" rx="5" fill="#fff" stroke="#0278c7" stroke-width="2.4"/><path d="M8 31h48" stroke="#3eadc4" stroke-width="3" stroke-linecap="round"/><rect x="13" y="28" width="6" height="6" rx="1" fill="#3eadc4"/><rect x="29" y="28" width="6" height="6" rx="1" fill="#3eadc4"/><rect x="45" y="28" width="6" height="6" rx="1" fill="#3eadc4"/></symbol>
+  <symbol id="i-c5" viewBox="0 0 64 64"><path d="M20 16c4-1.6 7 .6 10 .6s6-2.2 10-.6c4 1.7 5 6.5 3.8 11.2-1.2 4.5-2.4 6.8-3.2 11.8-.6 3.9-1.5 7.2-3.6 7.2-2.4 0-2.7-3.6-3.6-7.4-.6-2.6-1.8-3.9-3.4-3.9s-2.8 1.3-3.4 3.9c-.9 3.8-1.2 7.4-3.6 7.4-2.1 0-3-3.3-3.6-7.2-.8-5-2-7.3-3.2-11.8C15 22.5 16 17.7 20 16Z" fill="#fff" stroke="#0278c7" stroke-width="2.4" stroke-linejoin="round"/><path d="M50 8v10M45 13h10M52 30v6M49 33h6" stroke="#ffb925" stroke-width="2.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-c6" viewBox="0 0 64 64"><path d="M32 8 50 15v14c0 12-8 20-18 25-10-5-18-13-18-25V15Z" fill="#fff" stroke="#0278c7" stroke-width="2.4" stroke-linejoin="round"/><path d="m24 31 6 6 11-12" fill="none" stroke="#3eadc4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 30 30"><rect x="2" y="2" width="26" height="26" rx="8" fill="#c13584"/><circle cx="15" cy="15" r="6" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="22" cy="8" r="1.6" fill="#fff"/></symbol>
+  <symbol id="i-line" viewBox="0 0 30 30"><circle cx="15" cy="15" r="13" fill="#06c755"/><path d="M8 14c0-3.6 3.1-6 7-6s7 2.4 7 6-3.1 6-7 6c-.7 0-1.3-.1-2-.2L9.7 22l.8-3C9 17.9 8 16.1 8 14Z" fill="#fff"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 30 30"><rect x="2" y="6" width="26" height="18" rx="5" fill="#e62117"/><path d="m12.5 10.5 7 4.5-7 4.5Z" fill="#fff"/></symbol>
+</svg>
+
+<header class="hdr" id="top">
+  <div class="hdr__in">
+    <p class="hdr__logo">
+      <a class="logo" href="#top" aria-label="サンプル歯科クリニック トップへ">
+        <svg class="logo__mark"><use href="#i-mark"/></svg>
+        <span class="logo__txt"><span class="logo__en">SAMPLE DENTAL CLINIC</span><span class="logo__ja">サンプル歯科クリニック</span></span>
+      </a>
+    </p>
+    <nav class="hdr-nav" aria-label="グローバルナビゲーション">
+      <div class="hdr-nav__col">
+        <ul class="gnav">
+          <li><a href="#" class="gnav__link">初めての方へ</a></li>
+          <li><a href="#" class="gnav__link">当院について</a></li>
+          <li><a href="#" class="gnav__link">診療案内</a></li>
+          <li><a href="#" class="gnav__link">料金表</a></li>
+          <li><a href="#" class="gnav__link">アクセス</a></li>
+        </ul>
+        <div class="hdr-sub">
+          <a href="tel:00-0000-0000" class="hdr-sub__tel"><svg class="ico"><use href="#i-tel"/></svg>00-0000-0000</a>
+          <a href="#" class="hdr-sub__btn hdr-sub__btn--main">WEB予約</a>
+          <a href="#news" class="hdr-sub__btn">お知らせ</a>
+          <a href="#" class="hdr-sub__btn">採用情報<svg class="ico"><use href="#i-ext"/></svg></a>
+          <button type="button" class="hdr-sub__search js-search-open"><svg class="ico"><use href="#i-search"/></svg>検索する</button>
+        </div>
+      </div>
+    </nav>
+    <a href="#" class="hdr__reserve">WEB<br>予約</a>
+    <button type="button" class="menu-btn js-menu" aria-expanded="false" aria-controls="drawer" aria-label="メニューを開く">
+      <span class="menu-btn__lines"><span></span><span></span><span></span></span>
+      <span class="menu-btn__txt"><span class="menu-btn__txtin">メニュー</span></span>
+    </button>
+  </div>
+
+  <div class="search-layer" id="search-layer" hidden>
+    <div class="search-layer__in">
+      <p class="h-sec">サイト内検索</p>
+      <form class="search-form" action="#" onsubmit="return false">
+        <svg class="ico"><use href="#i-search"/></svg>
+        <input type="text" class="search-form__input" placeholder="キーワードを入力" aria-label="検索キーワード">
+        <button type="submit" class="search-form__submit">検索する</button>
+      </form>
+      <button type="button" class="search-layer__close js-search-close">閉じる<svg class="ico"><use href="#i-plus"/></svg></button>
+    </div>
+  </div>
+
+  <nav class="drawer" id="drawer" aria-label="サイトメニュー" hidden>
+    <div class="drawer__in">
+      <div class="drawer__main">
+        <div class="drawer__row">
+          <form class="search-form search-form--sm" action="#" onsubmit="return false">
+            <svg class="ico"><use href="#i-search"/></svg>
+            <input type="text" class="search-form__input" placeholder="キーワードを入力" aria-label="検索キーワード">
+            <button type="submit" class="search-form__submit">検索する</button>
+          </form>
+          <a href="#" class="drawer__btn">WEB予約</a>
+        </div>
+        <ul class="dr-top">
+          <li><a href="#" class="dr-top__link"><span class="dr-top__ico"><svg class="ico"><use href="#i-cal"/></svg></span>WEB予約</a></li>
+          <li><a href="#" class="dr-top__link"><span class="dr-top__ico"><svg class="ico"><use href="#i-cal"/></svg></span>診療カレンダー</a></li>
+          <li><a href="#" class="dr-top__link"><span class="dr-top__ico"><svg class="ico"><use href="#i-map"/></svg></span>交通アクセス</a></li>
+          <li><a href="#news" class="dr-top__link"><span class="dr-top__ico"><svg class="ico"><use href="#i-room"/></svg></span>お知らせ</a></li>
+          <li><a href="tel:00-0000-0000" class="dr-top__link dr-top__link--red"><span class="dr-top__ico"><svg class="ico"><use href="#i-tel"/></svg></span>お電話</a></li>
+        </ul>
+        <div class="dr-wrap">
+          <ul class="dr-list">
+            <li><a href="#" class="dr-list__link">診療案内<svg class="ico"><use href="#i-arrow"/></svg></a>
+              <ul class="dr-inlist dr-inlist--col2">
+                <li><a href="#">一般歯科・むし歯</a></li><li><a href="#">小児歯科</a></li>
+                <li><a href="#">矯正歯科</a></li><li><a href="#">審美・ホワイトニング</a></li>
+                <li><a href="#">予防・定期検診</a></li><li><a href="#">歯周病治療</a></li>
+                <li><a href="#">入れ歯・かぶせ物</a></li><li><a href="#">口腔外科</a></li>
+              </ul>
+            </li>
+          </ul>
+          <ul class="dr-list">
+            <li><a href="#" class="dr-list__link">初めての方へ<svg class="ico"><use href="#i-arrow"/></svg></a></li>
+            <li><a href="#" class="dr-list__link">当院について<svg class="ico"><use href="#i-arrow"/></svg></a>
+              <ul class="dr-inlist"><li><a href="#">院長あいさつ</a></li><li><a href="#">医師・スタッフ紹介</a></li><li><a href="#">院内紹介</a></li></ul>
+            </li>
+            <li><a href="#" class="dr-list__link">料金表<svg class="ico"><use href="#i-arrow"/></svg></a></li>
+            <li><a href="#" class="dr-list__link">アクセス<svg class="ico"><use href="#i-arrow"/></svg></a></li>
+            <li><a href="#" class="dr-list__link">お問い合わせ<svg class="ico"><use href="#i-arrow"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="drawer__side">
+        <div class="drawer__info">
+          <address>〒000-0000<br>サンプル県サンプル市1-2-3</address>
+          <a href="tel:00-0000-0000" class="drawer__tel"><svg class="ico"><use href="#i-tel"/></svg>00-0000-0000</a>
+        </div>
+        <div class="drawer__links">
+          <div class="sns">
+            <a href="#" class="sns__link" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+            <a href="#" class="sns__link" aria-label="LINE"><svg><use href="#i-line"/></svg></a>
+            <a href="#" class="sns__link" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a>
+          </div>
+          <a href="#" class="drawer__txtlink">お問い合わせ</a>
+          <a href="#" class="drawer__txtlink">プライバシーポリシー</a>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="drawer__close js-menu-close">閉じる<svg class="ico"><use href="#i-plus"/></svg></button>
+  </nav>
+</header>
+
+<main class="main">
+
+  <div class="hero">
+    <div class="hero-slider" aria-roledescription="carousel" aria-label="医院の写真">
+      <div class="hero-slider__track">
+        <div class="hero-slide is-active ph" data-ph="写真：外観"><img src="images/ph.svg" alt=""></div>
+        <div class="hero-slide ph" data-ph="写真：診療室"><img src="images/ph.svg" alt=""></div>
+        <div class="hero-slide ph" data-ph="写真：スタッフ"><img src="images/ph.svg" alt=""></div>
+      </div>
+      <div class="hero-ctrl">
+        <ul class="hero-ctrl__dots">
+          <li><button type="button" class="hero-ctrl__dot is-active" aria-label="1枚目"></button></li>
+          <li><button type="button" class="hero-ctrl__dot" aria-label="2枚目"></button></li>
+          <li><button type="button" class="hero-ctrl__dot" aria-label="3枚目"></button></li>
+        </ul>
+        <button type="button" class="hero-ctrl__toggle" aria-label="自動再生を止める"><span class="hero-ctrl__pause"></span><span class="hero-ctrl__play"></span></button>
+      </div>
+    </div>
+    <div class="hero__copywrap">
+      <h1 class="hero-copy js-in">
+        <span class="hero-copy__line"><b>歯</b><i>を</i>守る</span>
+        <span class="hero-copy__line"><b>笑顔</b><i>を</i>つなぐ</span>
+        <span class="hero-copy__line"><b>家族</b><i>と</i>つむぐ</span>
+      </h1>
+    </div>
+    <div class="hero-badge js-in">
+      <svg class="hero-badge__ring" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="badge-circle" d="M100,100 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0"/></defs>
+        <g class="hero-badge__rot"><text><textPath href="#badge-circle" textLength="548">RESERVE ・ RESERVE ・ RESERVE ・ RESERVE ・ RESERVE ・ </textPath></text></g>
+      </svg>
+      <a href="#" class="hero-badge__link">
+        <svg class="hero-badge__mark" aria-hidden="true"><use href="#i-mark"/></svg>
+      <span class="hero-badge__en">RESERVE</span>
+      <span class="hero-badge__ja">WEB予約<svg class="ico"><use href="#i-ext"/></svg></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="lead">
+    <div class="lead__in">
+      <ul class="lead-cards">
+        <li><a href="#" class="lead-card"><span class="lead-card__ico"><svg><use href="#i-c1"/></svg></span><span class="lead-card__txt"><em>はじめて</em>の方へ</span></a><span class="lead-card__arrow" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></span></li>
+        <li><a href="#" class="lead-card"><span class="lead-card__ico"><svg><use href="#i-c2"/></svg></span><span class="lead-card__txt"><em>一般歯科</em>むし歯治療</span></a><span class="lead-card__arrow" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></span></li>
+        <li><a href="#" class="lead-card"><span class="lead-card__ico"><svg><use href="#i-c3"/></svg></span><span class="lead-card__txt"><em>小児歯科</em>お子さまの歯</span></a><span class="lead-card__arrow" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></span></li>
+        <li><a href="#" class="lead-card"><span class="lead-card__ico"><svg><use href="#i-c4"/></svg></span><span class="lead-card__txt"><em>矯正歯科</em>歯並びの相談</span></a><span class="lead-card__arrow" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></span></li>
+        <li><a href="#" class="lead-card"><span class="lead-card__ico"><svg><use href="#i-c5"/></svg></span><span class="lead-card__txt"><em>審美歯科</em>ホワイトニング</span></a><span class="lead-card__arrow" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></span></li>
+        <li><a href="#" class="lead-card"><span class="lead-card__ico"><svg><use href="#i-c6"/></svg></span><span class="lead-card__txt"><em>予防歯科</em>定期検診</span></a><span class="lead-card__arrow" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></span></li>
+      </ul>
+
+      <div class="lead__sbs">
+        <div class="hours">
+          <dl class="hours__list">
+            <div class="hours__row">
+              <dt class="hours__term">診療時間</dt>
+              <dd class="hours__desc">
+                <p class="hours__txt">平日</p>
+                <p class="hours__time"><span>9:00〜13:00</span><span>14:30〜18:30</span></p>
+                <p class="hours__sub">土曜 9:00〜13:00</p>
+              </dd>
+            </div>
+            <div class="hours__row hours__row--off">
+              <dt class="hours__term">休診日</dt>
+              <dd class="hours__desc">
+                <ul class="hours__offs">
+                  <li>日曜日・祝日</li>
+                  <li>年末年始<span class="pc-only">（12月29日〜1月3日）</span><span class="sp-only">（12/29〜1/3）</span></li>
+                  <li>臨時休診<span class="pc-only">（お知らせでご案内）</span><span class="sp-only">（お知らせ）</span></li>
+                </ul>
+                <div class="hours__contact">
+                  <p class="hours__note">ご予約・ご相談は<br class="sp-only">お電話でも承ります。</p>
+                  <a href="tel:00-0000-0000" class="hours__tel"><svg class="ico"><use href="#i-tel"/></svg>00-0000-0000</a>
+                </div>
+              </dd>
+            </div>
+          </dl>
+          <a href="#" class="hours__band"><svg class="ico"><use href="#i-arrow"/></svg>初診のWEB予約はこちら</a>
+        </div>
+        <ul class="lead-btns">
+          <li><a href="#" class="lead-btn"><span class="lead-btn__ico"><svg class="ico"><use href="#i-cal"/></svg></span><span class="lead-btn__txt">診療カレンダー</span><svg class="ico lead-btn__arrow"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="#" class="lead-btn"><span class="lead-btn__ico"><svg class="ico"><use href="#i-map"/></svg></span><span class="lead-btn__txt">交通アクセス</span><svg class="ico lead-btn__arrow"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="#" class="lead-btn"><span class="lead-btn__ico"><svg class="ico"><use href="#i-room"/></svg></span><span class="lead-btn__txt">院内紹介</span><svg class="ico lead-btn__arrow"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="#" class="lead-btn"><span class="lead-btn__ico"><svg class="ico"><use href="#i-yen"/></svg></span><span class="lead-btn__txt">料金表</span><svg class="ico lead-btn__arrow"><use href="#i-arrow"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <section class="pickup">
+    <div class="sec-ttl"><h2 class="sec-ttl__ja">ピックアップ</h2><p class="sec-ttl__en">PICKUP</p></div>
+    <ul class="pickup-list">
+      <li class="pickup-item is-new"><a href="#" class="pickup-card">
+        <figure class="pickup-card__img ph" data-ph="画像：お知らせ"><img src="images/ph.svg" alt=""></figure>
+        <div class="pickup-card__in"><div class="pickup-card__meta"><span class="pickup-card__cate">お知らせ</span><time class="pickup-card__date" datetime="2026-11-24">2026.11.24</time></div><p class="pickup-card__ttl">年末年始の休診のお知らせ</p></div>
+      </a></li>
+      <li class="pickup-item is-new"><a href="#" class="pickup-card">
+        <figure class="pickup-card__img ph" data-ph="画像：定期検診"><img src="images/ph.svg" alt=""></figure>
+        <div class="pickup-card__in"><div class="pickup-card__meta"><span class="pickup-card__cate">お知らせ</span><time class="pickup-card__date" datetime="2026-11-20">2026.11.20</time></div><p class="pickup-card__ttl">定期検診のご案内（前回から3〜6か月が目安です）</p></div>
+      </a></li>
+      <li class="pickup-item is-new"><a href="#" class="pickup-card">
+        <figure class="pickup-card__img ph" data-ph="画像：ホワイトニング"><img src="images/ph.svg" alt=""></figure>
+        <div class="pickup-card__in"><div class="pickup-card__meta"><span class="pickup-card__cate">お知らせ</span><time class="pickup-card__date" datetime="2026-11-18">2026.11.18</time></div><p class="pickup-card__ttl">ホワイトニングの取り扱いを始めました</p></div>
+      </a></li>
+      <li class="pickup-item is-new"><a href="#" class="pickup-card">
+        <figure class="pickup-card__img ph" data-ph="画像：採用"><img src="images/ph.svg" alt=""></figure>
+        <div class="pickup-card__in"><div class="pickup-card__meta"><span class="pickup-card__cate">採用情報</span><time class="pickup-card__date" datetime="2026-11-10">2026.11.10</time></div><p class="pickup-card__ttl">歯科衛生士を募集しています（常勤・非常勤）</p></div>
+      </a></li>
+    </ul>
+  </section>
+
+  <section class="news" id="news">
+    <div class="sec-ttl"><h2 class="sec-ttl__ja">お知らせ</h2><p class="sec-ttl__en">NEWS</p></div>
+    <div class="news__in">
+      <div class="news-tabs" role="tablist">
+        <div class="news-tabcell"><button type="button" class="news-tab is-current" role="tab" aria-selected="true" data-tab="all">すべて</button></div>
+        <div class="news-tabcell"><button type="button" class="news-tab" role="tab" aria-selected="false" data-tab="notice">お知らせ</button></div>
+        <div class="news-tabcell"><button type="button" class="news-tab" role="tab" aria-selected="false" data-tab="closed">休診</button></div>
+        <div class="news-tabcell"><button type="button" class="news-tab" role="tab" aria-selected="false" data-tab="column">コラム</button></div>
+        <div class="news-tabcell"><button type="button" class="news-tab" role="tab" aria-selected="false" data-tab="recruit">採用情報</button></div>
+      </div>
+      <div class="news__main">
+        <ul class="news-list">
+          <li class="news-item" data-cat="notice closed"><a href="#" class="news-item__link"><time class="news-item__date" datetime="2026-11-24"><span class="news-item__year">2026</span>11.24</time><span class="news-item__in"><span class="news-item__cate">休診</span><span class="news-item__ttl">年末年始の休診のお知らせ</span><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+          <li class="news-item" data-cat="notice"><a href="#" class="news-item__link"><time class="news-item__date" datetime="2026-11-20"><span class="news-item__year">2026</span>11.20</time><span class="news-item__in"><span class="news-item__cate">お知らせ</span><span class="news-item__ttl">定期検診のご案内（前回から3〜6か月が目安です）</span><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+          <li class="news-item" data-cat="notice"><a href="#" class="news-item__link"><time class="news-item__date" datetime="2026-11-18"><span class="news-item__year">2026</span>11.18</time><span class="news-item__in"><span class="news-item__cate">お知らせ</span><span class="news-item__ttl">ホワイトニングの取り扱いを始めました</span><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+          <li class="news-item" data-cat="recruit"><a href="#" class="news-item__link"><time class="news-item__date" datetime="2026-11-10"><span class="news-item__year">2026</span>11.10</time><span class="news-item__in"><span class="news-item__cate">採用情報</span><span class="news-item__ttl">歯科衛生士を募集しています（常勤・非常勤）</span><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+          <li class="news-item" data-cat="column"><a href="#" class="news-item__link"><time class="news-item__date" datetime="2026-11-02"><span class="news-item__year">2026</span>11.02</time><span class="news-item__in"><span class="news-item__cate">コラム</span><span class="news-item__ttl">毎日の歯みがきで気をつけたいポイント</span><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+          <li class="news-item" data-cat="closed" hidden><a href="#" class="news-item__link"><time class="news-item__date" datetime="2026-10-28"><span class="news-item__year">2026</span>10.28</time><span class="news-item__in"><span class="news-item__cate">休診</span><span class="news-item__ttl">11月の臨時休診のお知らせ</span><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+          <li class="news-item" data-cat="column" hidden><a href="#" class="news-item__link"><time class="news-item__date" datetime="2026-10-15"><span class="news-item__year">2026</span>10.15</time><span class="news-item__in"><span class="news-item__cate">コラム</span><span class="news-item__ttl">お子さまの仕上げみがきのコツ</span><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+          <li class="news-item" data-cat="recruit" hidden><a href="#" class="news-item__link"><time class="news-item__date" datetime="2026-10-01"><span class="news-item__year">2026</span>10.01</time><span class="news-item__in"><span class="news-item__cate">採用情報</span><span class="news-item__ttl">歯科助手・受付スタッフを募集しています</span><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+        </ul>
+      </div>
+      <div class="news__more"><a href="#" class="txtlink"><span class="txtlink__txt">一覧をみる</span><svg class="ico"><use href="#i-arrow"/></svg></a></div>
+    </div>
+  </section>
+
+  <section class="feat">
+    <div class="feat__in">
+      <p class="feat__copy"><span>地域のかかりつけとして、歯の健康を支える。</span><span>家族みんなで通える歯科医院へ。</span></p>
+      <h2 class="h-sec feat__ttl">当院の特徴・取り組み</h2>
+      <ul class="feat-grid">
+        <li><a href="#" class="feat-tile ph" data-ph="写真：理念"><img src="images/ph.svg" alt="" class="feat-tile__img"><span class="feat-tile__txt">理念</span><span class="feat-tile__ico"><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a href="#" class="feat-tile ph" data-ph="写真：院長"><img src="images/ph.svg" alt="" class="feat-tile__img"><span class="feat-tile__txt">院長あいさつ</span><span class="feat-tile__ico"><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a href="#" class="feat-tile ph" data-ph="写真：スタッフ"><img src="images/ph.svg" alt="" class="feat-tile__img"><span class="feat-tile__txt">医師・<br class="sp-only">スタッフ紹介</span><span class="feat-tile__ico"><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a href="#" class="feat-tile ph" data-ph="写真：診療の様子"><img src="images/ph.svg" alt="" class="feat-tile__img"><span class="feat-tile__txt">痛みに配慮した治療</span><span class="feat-tile__ico"><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a href="#" class="feat-tile ph" data-ph="写真：滅菌室"><img src="images/ph.svg" alt="" class="feat-tile__img"><span class="feat-tile__txt">感染対策</span><span class="feat-tile__ico"><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a href="#" class="feat-tile ph" data-ph="写真：設備"><img src="images/ph.svg" alt="" class="feat-tile__img"><span class="feat-tile__txt">設備紹介</span><span class="feat-tile__ico"><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a href="#" class="feat-tile ph" data-ph="写真：キッズスペース"><img src="images/ph.svg" alt="" class="feat-tile__img"><span class="feat-tile__txt">小児歯科</span><span class="feat-tile__ico"><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a href="#" class="feat-tile ph" data-ph="写真：矯正相談"><img src="images/ph.svg" alt="" class="feat-tile__img"><span class="feat-tile__txt">矯正歯科</span><span class="feat-tile__ico"><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a href="#" class="feat-tile ph" data-ph="写真：カウンセリング"><img src="images/ph.svg" alt="" class="feat-tile__img"><span class="feat-tile__txt">審美歯科</span><span class="feat-tile__ico"><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a href="#" class="feat-tile ph" data-ph="写真：クリーニング"><img src="images/ph.svg" alt="" class="feat-tile__img"><span class="feat-tile__txt">予防歯科</span><span class="feat-tile__ico"><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a href="#" class="feat-tile ph" data-ph="図版：数字"><img src="images/ph.svg" alt="" class="feat-tile__img"><span class="feat-tile__txt">数字で見る<br class="sp-only">当院</span><span class="feat-tile__ico"><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a href="#" class="feat-tile ph" data-ph="写真：待合室"><img src="images/ph.svg" alt="" class="feat-tile__img"><span class="feat-tile__txt">院内紹介</span><span class="feat-tile__ico"><svg class="ico"><use href="#i-arrow"/></svg></span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="visit">
+    <h2 class="h-sec">ご来院の皆さまへ</h2>
+    <div class="visit__in">
+      <div class="visit__box">
+        <a href="#" class="visit-card">
+          <span class="visit-card__bg ph" data-ph="写真：受付"><img src="images/ph.svg" alt=""></span>
+          <span class="visit-card__ttl">患者さまへ</span>
+          <span class="visit-card__txt">はじめての方も安心して通えるよう、<br>わかりやすい説明を心がけています。</span>
+          <span class="visit-card__ico"><svg class="ico"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a href="#" class="visit-card visit-card--red">
+          <span class="visit-card__bg ph" data-ph="写真：院長と連携先"><img src="images/ph.svg" alt=""></span>
+          <span class="visit-card__ttl">紹介元の先生方へ</span>
+          <span class="visit-card__txt">地域の医科・歯科の先生方と連携し、<br>適切な診療につなげています。</span>
+          <span class="visit-card__ico"><svg class="ico"><use href="#i-arrow"/></svg></span>
+        </a>
+        <p class="visit__copy"><svg class="visit__mark" aria-hidden="true"><use href="#i-mark"/></svg><span>まもる。<br class="pc-only">つながる。</span></p>
+      </div>
+      <div class="visit-btns">
+        <a href="#" class="btn btn--large"><svg class="ico"><use href="#i-arrow"/></svg>ご予約について</a>
+        <a href="#" class="btn btn--large"><svg class="ico"><use href="#i-arrow"/></svg>よくあるご質問</a>
+        <a href="#" class="btn btn--large"><svg class="ico"><use href="#i-arrow"/></svg>お支払い方法</a>
+      </div>
+      <div class="visit__town ph" data-ph="写真：医院周辺の街並み"><img src="images/ph.svg" alt=""></div>
+    </div>
+  </section>
+
+  <div class="recruit-bnrs">
+    <a href="#" class="recruit-bnr recruit-bnr--a">
+      <span class="recruit-bnr__bg ph" data-ph="写真：採用イメージ"><img src="images/ph.svg" alt=""></span>
+      <span class="recruit-bnr__in">
+        <span><span class="recruit-bnr__ttl">歯科医師<br>採用情報</span><span class="recruit-bnr__en">SAMPLE DENTAL CLINIC<br>RECRUIT<br>DENTIST</span></span>
+        <span class="recruit-bnr__ico"><svg class="ico"><use href="#i-ext"/></svg></span>
+      </span>
+    </a>
+    <a href="#" class="recruit-bnr recruit-bnr--b">
+      <span class="recruit-bnr__bg ph" data-ph="写真：歯科衛生士"><img src="images/ph.svg" alt=""></span>
+      <span class="recruit-bnr__in">
+        <span><span class="recruit-bnr__ttl">歯科衛生士<br>採用情報</span><span class="recruit-bnr__en">SAMPLE DENTAL CLINIC<br>RECRUIT<br>DENTAL HYGIENIST</span></span>
+        <span class="recruit-bnr__ico"><svg class="ico"><use href="#i-ext"/></svg></span>
+      </span>
+    </a>
+    <a href="#" class="recruit-bnr recruit-bnr--c">
+      <span class="recruit-bnr__bg ph" data-ph="写真：受付スタッフ"><img src="images/ph.svg" alt=""></span>
+      <span class="recruit-bnr__in">
+        <span><span class="recruit-bnr__ttl">歯科助手・受付<br>採用情報</span><span class="recruit-bnr__en">SAMPLE DENTAL CLINIC<br>RECRUIT<br>ASSISTANT / RECEPTION</span></span>
+        <span class="recruit-bnr__ico"><svg class="ico"><use href="#i-ext"/></svg></span>
+      </span>
+    </a>
+  </div>
+</main>
+
+<footer class="ftr">
+  <div class="ftr__in">
+    <div class="ftr__sbs">
+      <div class="ftr__info">
+        <a href="#top" class="ftr__logo logo" aria-label="トップへ">
+          <svg class="logo__mark"><use href="#i-mark"/></svg>
+          <span class="logo__txt"><span class="logo__en">SAMPLE DENTAL CLINIC</span><span class="logo__ja">サンプル歯科クリニック</span></span>
+        </a>
+        <address class="ftr__addr">〒000-0000　サンプル県サンプル市1-2-3</address>
+        <div class="ftr-tel">
+          <p class="ftr-tel__row">電話<a href="tel:00-0000-0000" class="ftr-tel__num"><svg class="ico"><use href="#i-tel"/></svg>00-0000-0000</a>（代表）</p>
+          <p class="ftr-tel__row">予約<a href="tel:00-0000-0001" class="ftr-tel__num"><svg class="ico"><use href="#i-tel"/></svg>00-0000-0001</a></p>
+          <p class="ftr-tel__row">FAX<span class="ftr-tel__num"><svg class="ico"><use href="#i-room"/></svg>00-0000-0002</span></p>
+        </div>
+        <div class="sns ftr__sns">
+          <a href="#" class="sns__link" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+          <a href="#" class="sns__link" aria-label="LINE"><svg><use href="#i-line"/></svg></a>
+          <a href="#" class="sns__link" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a>
+        </div>
+      </div>
+      <ul class="ftr-bnrs">
+        <li><a href="#" class="ftr-bnr ftr-bnr--a"><span class="ftr-bnr__ttl">歯科医師<br>採用情報</span><span class="ftr-bnr__en">DENTIST</span><svg class="ico"><use href="#i-ext"/></svg></a></li>
+        <li><a href="#" class="ftr-bnr ftr-bnr--b"><span class="ftr-bnr__ttl">歯科衛生士<br>採用情報</span><span class="ftr-bnr__en">HYGIENIST</span><svg class="ico"><use href="#i-ext"/></svg></a></li>
+        <li><a href="#" class="ftr-bnr ftr-bnr--c"><span class="ftr-bnr__ttl">歯科助手・受付<br>採用情報</span><span class="ftr-bnr__en">ASSISTANT</span><svg class="ico"><use href="#i-ext"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="ftr-btm">
+      <ul class="ftr-links">
+        <li><a href="#">お問い合わせ</a></li>
+        <li><a href="#">プライバシーポリシー</a></li>
+        <li><a href="#">サイトマップ</a></li>
+      </ul>
+      <p class="ftr-btm__copy">&copy; 2026 SAMPLE DENTAL CLINIC. <br class="sp-only">All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#top" class="pagetop" aria-label="ページの先頭へ"><svg class="ico"><use href="#i-up"/></svg></a>
+
+<script src="script.js"></script>
+</body>
+</html>
